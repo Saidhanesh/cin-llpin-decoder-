@@ -1,0 +1,14 @@
+:root{color-scheme:light;--bg:#eef3f2;--card:#fff;--ink:#142b2e;--mute:#536a6d;--line:#cbd9d7;--acc:#0b6b62;--on:#fff;--bad:#b3261e;--s1:#d5e8ff;--s2:#ffe3b8;--s3:#d9efd0;--s4:#f2dcf5;--s5:#ffd9d4;--s6:#e2e6ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1d1f;--card:#17292c;--ink:#e6f1ef;--mute:#9db5b3;--line:#2e474a;--acc:#5fd0c0;--on:#08211e;--bad:#ff9d94;--s1:#1f4166;--s2:#5c4316;--s3:#2b4f24;--s4:#4d2e55;--s5:#63302b;--s6:#344247}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1d1f;--card:#17292c;--ink:#e6f1ef;--mute:#9db5b3;--line:#2e474a;--acc:#5fd0c0;--on:#08211e;--bad:#ff9d94;--s1:#1f4166;--s2:#5c4316;--s3:#2b4f24;--s4:#4d2e55;--s5:#63302b;--s6:#344247}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}*{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px 48px}h1{margin:0 0 4px;font-size:1.7rem}p{margin:0 0 12px;color:var(--mute)}
+textarea{width:100%;min-height:150px;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:500 .95rem/1.7 "IBM Plex Mono",monospace}
+button{font:600 .95rem "IBM Plex Sans",sans-serif;padding:9px 14px;border-radius:6px;border:1px solid var(--acc);background:none;color:var(--acc);cursor:pointer}
+button.go{background:var(--acc);color:var(--on)}.bar{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 20px}
+article{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:6px;padding:12px 14px;margin-top:10px}
+article.no{border-left-color:var(--bad)}.id{font:600 1.02rem/2 "IBM Plex Mono",monospace;overflow-wrap:anywhere}.id span{padding:3px 2px;margin-right:2px}
+.v{font-weight:600;color:var(--acc)}.no .v{color:var(--bad)}
+dl{display:grid;grid-template-columns:8.5em 1fr;gap:2px 10px;margin:8px 0 0}dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+dt i{display:inline-block;width:.7em;height:.7em;margin-right:6px}ul{margin:6px 0 0;padding-left:20px}small{display:block;color:var(--mute);margin-top:8px}

@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CIN and LLPIN decoder</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><main>
+<h1>CIN and LLPIN decoder</h1>
+<p>Paste one identifier per line. This checks the format and reads what the characters say. It does not confirm that the entity exists in MCA records.</p>
+<textarea id="in" aria-label="CINs and LLPINs" spellcheck="false" placeholder="L17110MH1973PLC019786&#10;AAA-1234"></textarea>
+<div class="bar"><button class="go" id="run">Decode list</button><button id="ex">Try examples</button><button id="copy" hidden>Copy results as CSV</button></div>
+<div id="sum" aria-live="polite"></div><div id="out"></div>
+</main><script src="app.js"></script></body></html>
